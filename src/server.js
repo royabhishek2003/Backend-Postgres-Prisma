@@ -1,6 +1,6 @@
 import express from "express";
 import movieRouter from "./routes/movie.router.js";
-import authRouter from "./routes/auth.router.js"
+import {authRouter} from "./routes/auth.router.js"
 import {config} from "dotenv"
 import {connectDb, disconnectDb, prisma} from "./config/db.js"
 config();
